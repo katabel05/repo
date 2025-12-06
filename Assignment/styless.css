@@ -1,0 +1,17 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: beige;
+    color: brown;
+}
+
+nav a_{
+    margin-right: 10px;
+    text-decoration: chartreuse;
+}
+
+h1{
+    margin-top: 20px;
+}
+button:hover{
+    background-color: blueviolet;
+}

@@ -1,0 +1,14 @@
+body {
+  font-family: Arial;
+  background: white;
+  color: black;
+}
+
+nav a {
+  margin-right: 10px;
+  text-decoration: hotpink;
+}
+
+h1 {
+  margin-top: 20px;
+}
